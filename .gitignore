@@ -1,0 +1,24 @@
+# Виртуальное окружение
+venv/
+env/
+
+# Кэши Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# База данных и бэкапы
+*.db
+*.sqlite
+*.sqlite3
+backup_*.sqlite
+
+# Файлы IDE
+.vscode/
+.idea/
+
+# Отчёты (генерируются приложением)
+reports/
+*.xlsx
+*.csv
+*.pdf
