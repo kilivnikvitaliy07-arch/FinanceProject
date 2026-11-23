@@ -1,0 +1,58 @@
+/* ui/styles.qss */
+/* Цветовая схема: Финансы (Доверие + Рост + Чистота) */
+/* Шрифты: Inter для UI, JetBrains Mono для цифр */
+
+QWidget {
+    background-color: #F8FAFC; /* Светлый сланец (фон) */
+    color: #0F172A;            /* Тёмный сланец (текст) */
+    font-family: "Segoe UI", "Roboto", "Inter", sans-serif;
+    font-size: 14px;
+}
+
+QLabel {
+    color: #0F172A;
+}
+
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 2px solid #CBD5E1;
+    border-radius: 6px;
+    padding: 8px;
+    font-size: 14px;
+    selection-background-color: #1E3A8A;
+}
+
+QLineEdit:focus {
+    border: 2px solid #1E3A8A; /* Синий акцент при фокусе */
+}
+
+/* Заголовки и цифры */
+QLabel#TitleLabel {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1E3A8A;
+}
+
+QLabel#MoneyLabel {
+    font-family: "Consolas", "Courier New", monospace; /* Моноширинный для цифр */
+    font-size: 18px;
+    font-weight: bold;
+    color: #10B981; /* Изумрудный для денег */
+}
+
+/* Таблицы */
+QTableView, QTableWidget {
+    background-color: #FFFFFF;
+    alternate-background-color: #F1F5F9;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    gridline-color: #E2E8F0;
+}
+
+QHeaderView::section {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    padding: 6px;
+    border: none;
+    font-weight: bold;
+}
